@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "sYunfk5qD1363hmC7NFMsKoIRApkJpPIQCU1+QLVNnc=",
+  "Source": "CoreGymApi",
+  "BasePath": "_content/CoreGymApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
